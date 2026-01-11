@@ -1,0 +1,15 @@
+//
+//  Untitled.swift
+//  CodeBreaker
+//
+//  Created by Günseli Ünsal on 7.01.2026.
+//
+
+//MARK: TYPE SAFETY AND TYPE INFERENCE
+
+TYPE INFERENCE
+
+Swift infers that you want the constant to be an Int, because you have initialized it with a number that looks like an integer:
+
+let meaningOfEverything = 42
+
